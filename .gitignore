@@ -1,0 +1,5 @@
+node_modules/
+recordings/
+/scripts/
+.DS_Store
+*.log

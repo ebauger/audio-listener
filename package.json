@@ -1,0 +1,26 @@
+{
+  "name": "audio-listener",
+  "version": "1.0.0",
+  "description": "Automate Audio Hijack to record VoIP calls from native and browser-based applications",
+  "main": "src/index.js",
+  "bin": {
+    "audio-listener": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "setup": "node src/cli.js setup",
+    "test": "node --test src/__tests__/*.test.js"
+  },
+  "keywords": [
+    "audio-hijack",
+    "voip",
+    "recording",
+    "macos",
+    "automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module"
+}
